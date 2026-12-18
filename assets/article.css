@@ -41,3 +41,8 @@
     }
   }
 }
+
+.prosa table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.95rem}
+.prosa th,.prosa td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid #cfd8dc;vertical-align:top}
+.prosa th{font-weight:700;border-bottom:2px solid #0a2433}
+@media(max-width:640px){.prosa table{display:block;overflow-x:auto}}
